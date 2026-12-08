@@ -1,9 +1,9 @@
 ﻿{
 	"pack": {
-		"pack_format": 97,
+		"pack_format": 104,
 		"min_format": 64,
-		"max_format": 97,
-		"supported_formats": [64, 97],
+		"max_format": 104,
+		"supported_formats": [64, 104],
 		"description": [
 				{"text":"Loyalty", "color":"#9c0000"},
 				{"text":" & ", "color":"white"},
